@@ -1,0 +1,20 @@
+{
+  "name": "salt_lint",
+  "package": "salt-lint",
+  "version": "1.0.0",
+  "title": "مكتبة salt_lint — مكتبة saltlint للغة APL للغة APL",
+  "description": "مكتبة saltlint للغة APL. كلمات عربية للغة APL تلف حزمة saltlint.",
+  "entry": "salt_lint_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "salt-lint"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "salt_lint"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-salt_lint"
+}
